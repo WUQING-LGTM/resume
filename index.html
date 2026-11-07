@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="朱启洋 · 个人简历｜思想政治教育专业本科在读，市级文学期刊发表作者" />
+<title>朱启洋 · 个人简历</title>
+<style>
+/* ============ 设计令牌 ============ */
+:root{
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", Roboto, Helvetica, Arial, sans-serif;
+  --maxw: 1060px;
+  --r-s: 10px; --r: 16px; --r-l: 22px;
+  --ease: cubic-bezier(.4,0,.2,1);
+  --dur: 200ms;
+}
+html[data-theme="light"]{
+  --bg:#f4f6fb; --surface:#ffffff; --surface-2:#f8f9fc;
+  --text:#121826; --muted:#5b6478; --line:rgba(18,24,38,.10); --grid:rgba(18,24,38,.045);
+  --primary:#2f52d0; --primary-soft:rgba(47,82,208,.10); --on-primary:#ffffff;
+  --secondary:#a9761f; --secondary-soft:rgba(169,118,31,.12);
+  --grad: linear-gradient(120deg,#2f52d0 0%,#5b7cf7 52%,#b3803a 100%);
+  --grad-text: linear-gradient(100deg,#2f52d0 0%,#7f5bb8 55%,#a9761f 100%);
+  --grad-bar: linear-gradient(90deg,#6d8af8 0%,#2f52d0 100%);
+  --on-grad:#ffffff;
+  --shadow: 0 1px 2px rgba(16,24,40,.04), 0 10px 26px rgba(16,24,40,.06);
+  --shadow-hover: 0 2px 6px rgba(16,24,40,.07), 0 18px 40px rgba(16,24,40,.13);
+  --nav-bg: rgba(244,246,251,.76);
+}
+html[data-theme="dark"]{
+  --bg:#0a0d14; --surface:#131823; --surface-2:#171d29;
+  --text:#e9edf6; --muted:#98a2b8; --line:rgba(233,237,246,.11); --grid:rgba(233,237,246,.05);
+  --primary:#8aa2ff; --primary-soft:rgba(138,162,255,.14); --on-primary:#0b0e15;
+  --secondary:#e0b273; --secondary-soft:rgba(224,178,115,.14);
+  --grad: linear-gradient(120deg,#7f9bff 0%,#a9b8ff 52%,#e0b273 100%);
+  --grad-text: linear-gradient(100deg,#a9b8ff 0%,#c9b7ff 55%,#e0b273 100%);
+  --grad-bar: linear-gradient(90deg,#b9c6ff 0%,#8aa2ff 100%);
+  --on-grad:#0b0e15;
+  --shadow: 0 1px 2px rgba(0,0,0,.45), 0 12px 30px rgba(0,0,0,.35);
+  --shadow-hover: 0 2px 8px rgba(0,0,0,.5), 0 20px 46px rgba(0,0,0,.5);
+  --nav-bg: rgba(10,13,20,.72);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:86px}
+body{
+  margin:0;font-family:var(--font-sans);font-size:16px;line-height:1.72;color:var(--text);
+  background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  transition:background var(--dur) var(--ease), color var(--dur) var(--ease);
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background:
+    radial-gradient(900px 520px at 8% -12%, var(--primary-soft), transparent 62%),
+    radial-gradient(760px 480px at 102% -4%, var(--secondary-soft), transparent 58%);
+}
+body::after{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.85;
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:60px 60px;
+  -webkit-mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000,transparent 78%);
+          mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000,transparent 78%);
+}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700;letter-spacing:.01em}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit}
+::selection{background:var(--primary-soft)}
+:focus-visible{outline:2px solid var(--primary);outline-offset:2px;border-radius:8px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--surface);padding:10px 14px;border-radius:0 0 var(--r-s) 0;z-index:99}
+.skip:focus{left:0}
+
+/* ============ 顶部导航 ============ */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:60;
+  background:var(--nav-bg);
+  -webkit-backdrop-filter:saturate(180%) blur(14px);backdrop-filter:saturate(180%) blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{max-width:var(--maxw);margin:0 auto;display:flex;align-items:center;gap:10px;padding:9px 18px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:700;white-space:nowrap;font-size:15px}
+.brand-mark{
+  width:28px;height:28px;border-radius:9px;background:var(--grad);color:var(--on-grad);
+  display:grid;place-items:center;font-size:13px;font-weight:700;letter-spacing:0
+}
+.nav-links{display:flex;gap:2px;flex:1;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;padding:0 4px}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-link{
+  appearance:none;border:0;background:transparent;color:var(--muted);font-size:14px;cursor:pointer;
+  padding:7px 11px;border-radius:999px;white-space:nowrap;transition:color var(--dur) var(--ease),background var(--dur) var(--ease);
+}
+.nav-link:hover{color:var(--text);background:var(--primary-soft)}
+.nav-link[aria-current="true"]{color:var(--primary);background:var(--primary-soft);font-weight:600}
+.nav-actions{display:flex;gap:8px;align-items:center;margin-left:auto}
+.icon-btn{
+  width:38px;height:38px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--text);
+  display:grid;place-items:center;cursor:pointer;flex:none;
+  transition:transform var(--dur) var(--ease),box-shadow var(--dur) var(--ease),color var(--dur) var(--ease),border-color var(--dur) var(--ease),background var(--dur) var(--ease);
+}
+.icon-btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover);color:var(--primary);border-color:transparent}
+.ic{width:18px;height:18px;flex:none;display:block}
+.fade-swap{animation:pop var(--dur) var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}
+
+/* ============ 主体 ============ */
+main{max-width:var(--maxw);margin:0 auto;padding:86px 18px 40px}
+section{scroll-margin-top:86px}
+.section{margin-bottom:52px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.eyebrow{
+  font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--secondary);
+  font-weight:700;border-left:2px solid var(--secondary);padding-left:8px
+}
+.sec-head h2{font-size:clamp(20px,3.4vw,25px)}
+.sec-head .hint{color:var(--muted);font-size:13.5px;margin-left:auto}
+.rule{height:1px;background:linear-gradient(90deg,var(--line),transparent);margin:0 0 18px}
+
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);
+  transition:transform var(--dur) var(--ease),box-shadow var(--dur) var(--ease),border-color var(--dur) var(--ease);
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:transparent}
+
+/* 进入动效 */
+.reveal{opacity:0;transform:translateY(14px)}
+.reveal.in{opacity:1;transform:none;transition:opacity 240ms var(--ease),transform 240ms var(--ease)}
+
+/* ============ Hero ============ */
+.hero{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:22px;align-items:start;margin-bottom:44px}
+.hero-main{padding:6px 0}
+.hero h1{font-size:clamp(30px,5.6vw,46px);letter-spacing:.02em;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.hero-role{margin-top:8px;color:var(--muted);font-size:15.5px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.dot-sep{width:4px;height:4px;border-radius:50%;background:var(--line)}
+.pill{
+  display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;font-size:12.5px;font-weight:600;
+  background:var(--secondary-soft);color:var(--secondary);border:1px solid transparent;white-space:nowrap
+}
+.pill.primary{background:var(--primary-soft);color:var(--primary)}
+.summary{margin-top:16px;color:var(--muted);font-size:15px;max-width:62ch}
+.keywords{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{
+  border:1px solid var(--line);background:var(--surface-2);border-radius:999px;padding:4px 11px;font-size:12.8px;color:var(--muted);
+  transition:transform var(--dur) var(--ease),color var(--dur) var(--ease),border-color var(--dur) var(--ease)
+}
+.chip:hover{transform:translateY(-2px);color:var(--primary);border-color:var(--primary)}
+.contact-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border-radius:12px;cursor:pointer;
+  border:1px solid var(--line);background:var(--surface);color:var(--text);font-size:14px;font-weight:600;
+  transition:transform var(--dur) var(--ease),box-shadow var(--dur) var(--ease),color var(--dur) var(--ease),border-color var(--dur) var(--ease);
+}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover);text-decoration:none;border-color:transparent;color:var(--primary)}
+.btn.primary{background:var(--grad);color:var(--on-grad);border-color:transparent}
+.btn.primary:hover{color:var(--on-grad);opacity:.94}
+.btn.ok{color:var(--primary);border-color:var(--primary)}
+.btn .ic{width:16px;height:16px}
+
+.profile{padding:22px;position:relative;overflow:hidden}
+.profile::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--grad)}
+.avatar{
+  width:68px;height:68px;border-radius:20px;background:var(--grad);color:var(--on-grad);
+  display:grid;place-items:center;font-size:28px;font-weight:700;margin-bottom:14px;
+  box-shadow:0 10px 24px var(--primary-soft)
+}
+.facts{display:grid;gap:10px;margin-top:16px}
+.fact{display:flex;gap:10px;align-items:flex-start;font-size:13.6px}
+.fact .k{color:var(--muted);flex:none;width:62px}
+.fact .v{color:var(--text);font-weight:500}
+.fact .v.muted{color:var(--muted);font-weight:400}
+
+/* ============ 亮点 ============ */
+.hl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.hl-card{padding:18px}
+.hl-card .top{display:flex;align-items:center;gap:9px;color:var(--primary);margin-bottom:10px}
+.hl-card .top .ic{width:17px;height:17px}
+.metric{
+  font-size:21px;font-weight:700;background:var(--grad-text);-webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent;letter-spacing:.01em
+}
+.hl-card h3{font-size:14.6px;margin-top:8px;line-height:1.5}
+.hl-card p{color:var(--muted);font-size:13.2px;margin-top:5px}
+
+/* ============ Tabs ============ */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{
+  appearance:none;cursor:pointer;padding:8px 15px;border-radius:999px;font-size:13.6px;font-weight:600;
+  border:1px solid var(--line);background:var(--surface);color:var(--muted);
+  transition:color var(--dur) var(--ease),background var(--dur) var(--ease),transform var(--dur) var(--ease),border-color var(--dur) var(--ease)
+}
+.tab:hover{transform:translateY(-2px);color:var(--primary);border-color:var(--primary)}
+.tab[aria-selected="true"]{background:var(--grad);color:var(--on-grad);border-color:transparent}
+.panel[hidden]{display:none}
+.panel{animation:panelIn 220ms var(--ease) both}
+@keyframes panelIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:26px}
+.tl-item{position:relative;margin-bottom:14px}
+.tl-item::before{content:"";position:absolute;left:-21px;top:20px;bottom:-14px;width:1px;background:var(--line)}
+.tl-item:last-child::before{display:none}
+.tl-dot{
+  position:absolute;left:-26px;top:17px;width:11px;height:11px;border-radius:50%;
+  background:var(--surface);border:2px solid var(--primary);box-shadow:0 0 0 4px var(--primary-soft)
+}
+.tl-body{padding:16px 18px}
+.tl-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.tl-role{font-size:16px}
+.tl-org{color:var(--muted);font-size:13.4px}
+.tl-time{
+  margin-left:auto;font-size:12.4px;color:var(--secondary);background:var(--secondary-soft);
+  padding:2px 9px;border-radius:999px;white-space:nowrap;font-variant-numeric:tabular-nums
+}
+.points{margin-top:10px;display:grid;gap:6px}
+.points li{position:relative;padding-left:15px;color:var(--muted);font-size:13.8px}
+.points li::before{content:"";position:absolute;left:2px;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--primary);opacity:.55}
+
+/* ============ 项目卡片 ============ */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:14px}
+.p-card{padding:18px;display:flex;flex-direction:column;gap:10px}
+.p-card h3{font-size:16px}
+.p-meta{color:var(--muted);font-size:12.6px}
+.p-desc{color:var(--muted);font-size:13.6px}
+.p-tags{display:flex;flex-wrap:wrap;gap:6px}
+.p-result{
+  margin-top:auto;font-size:13px;color:var(--primary);background:var(--primary-soft);
+  border-radius:var(--r-s);padding:8px 11px;display:flex;align-items:center;gap:7px
+}
+.p-result .ic{width:15px;height:15px}
+
+/* ============ 技能 ============ */
+.skill-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.skill-card{padding:18px}
+.skill-card h3{font-size:15px;display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.skill-card h3 .ic{width:17px;height:17px;color:var(--primary)}
+.skill{margin-bottom:13px}
+.skill-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13.4px;margin-bottom:6px}
+.skill-note{color:var(--muted);font-size:11.8px}
+.bar{height:7px;border-radius:999px;background:var(--primary-soft);overflow:hidden}
+.bar > span{display:block;height:100%;width:0;border-radius:999px;background:var(--grad-bar);transition:width 780ms var(--ease)}
+.reveal.in .bar > span{width:var(--w,0%)}
+
+/* ============ 教育 ============ */
+.edu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.edu-card{padding:20px}
+.edu-school{font-size:18px;display:flex;align-items:center;gap:9px}
+.edu-school .ic{width:19px;height:19px;color:var(--primary)}
+.edu-major{color:var(--muted);font-size:14px;margin-top:6px}
+.edu-time{font-size:12.6px;color:var(--secondary);background:var(--secondary-soft);border-radius:999px;padding:3px 10px;display:inline-block;margin-top:10px}
+.courses{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.edu-note{color:var(--muted);font-size:13.4px;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}
+.eval-list{display:grid;gap:10px;margin-top:4px}
+.eval-item{display:flex;gap:11px;align-items:flex-start}
+.eval-item .ic{width:17px;height:17px;color:var(--secondary);margin-top:3px}
+.eval-item b{font-size:14px}
+.eval-item p{color:var(--muted);font-size:13.4px}
+
+/* ============ 页脚 & 浮动按钮 ============ */
+footer{border-top:1px solid var(--line);margin-top:20px;padding:26px 18px 40px;background:var(--surface-2)}
+.foot-inner{max-width:var(--maxw);margin:0 auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;color:var(--muted);font-size:13px}
+.to-top{
+  position:fixed;right:18px;bottom:22px;z-index:55;width:44px;height:44px;border-radius:14px;
+  border:1px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;transform:translateY(12px);pointer-events:none;
+  transition:opacity var(--dur) var(--ease),transform var(--dur) var(--ease),color var(--dur) var(--ease)
+}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top:hover{color:var(--primary)}
+.print-only{display:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ============ 响应式 ============ */
+@media (max-width:880px){
+  .hero{grid-template-columns:1fr}
+  .hero h1{font-size:clamp(28px,7vw,38px)}
+  main{padding-top:80px}
+}
+@media (max-width:560px){
+  body{font-size:15.4px}
+  .nav-inner{padding:8px 12px;gap:6px}
+  .brand span.name{display:none}
+  .nav-link{font-size:13px;padding:6px 9px}
+  .btn{padding:9px 13px;font-size:13.4px}
+  .section{margin-bottom:42px}
+  .hl-grid,.cards,.skill-groups,.edu-grid{grid-template-columns:1fr}
+  .tl-time{margin-left:0}
+  .tl-head{gap:6px}
+}
+
+/* ============ 无障碍：降低动效 ============ */
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .reveal{opacity:1;transform:none}
+  .reveal.in .bar > span{width:var(--w,0%)}
+}
+
+/* ============ 打印 ============ */
+@page{size:A4;margin:12mm}
+@media print{
+  html,html[data-theme="dark"],html[data-theme="light"]{
+    --bg:#fff;--surface:#fff;--surface-2:#fff;--text:#000;--muted:#3d3d3d;--line:#d6d9df;--grid:transparent;
+    --shadow:none;--shadow-hover:none;--primary:#14357f;--secondary:#7a5312;--primary-soft:#eef1f8;--secondary-soft:#f5f0e6;
+  }
+  body{background:#fff!important;color:#000!important;font-size:10.6pt;line-height:1.55}
+  body::before,body::after{display:none!important}
+  .nav,.to-top,.no-print,.tabs,.skip{display:none!important}
+  main{max-width:100%;padding:0}
+  .section{margin-bottom:14px;break-inside:avoid;page-break-inside:avoid}
+  .sec-head .hint{display:none!important}
+  .card{box-shadow:none!important;border:1px solid #d6d9df!important;transform:none!important;background:#fff!important}
+  .reveal{opacity:1!important;transform:none!important}
+  .hero{grid-template-columns:1.5fr 1fr;gap:12px;margin-bottom:12px}
+  .avatar{width:52px;height:52px;font-size:22px;border-radius:14px;box-shadow:none}
+  .metric,.btn.primary{background:none!important;color:#14357f!important;-webkit-text-fill-color:#14357f!important}
+  .btn{border:1px solid #d6d9df!important;color:#000!important;padding:6px 10px!important}
+  .panel[hidden]{display:block!important}
+  .panel{animation:none!important;break-inside:avoid}
+  .panel + .panel{margin-top:10px}
+  .panels.multi .panel[data-label]::before{
+    content:attr(data-label);display:block;font-weight:700;font-size:10.4pt;color:#14357f;
+    margin:8px 0 6px;padding-bottom:3px;border-bottom:1px solid #d6d9df
+  }
+  .tl-item,.hl-card,.p-card,.skill-card{break-inside:avoid}
+  .bar > span{width:var(--w,0%)!important;background:#14357f!important}
+  .print-only{display:block!important}
+  .print-head{border-bottom:2px solid #14357f;padding-bottom:6px;margin-bottom:10px}
+  .print-head h1{font-size:17pt}
+  .print-head p{font-size:9.6pt;color:#3d3d3d;margin-top:2px}
+  footer{margin-top:8px;padding:8px 0 0;background:#fff}
+  a{color:#000!important;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#hero">跳到主要内容</a>
+
+<header class="nav no-print">
+  <div class="nav-inner">
+    <div class="brand"><span class="brand-mark" id="brandMark">朱</span><span class="name" id="brandName">朱启洋</span></div>
+    <nav class="nav-links" id="navLinks" aria-label="页面导航"></nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="langBtn" type="button" hidden aria-label="切换语言"></button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="切换深浅色模式"></button>
+      <button class="icon-btn" id="printBtn" type="button" aria-label="打印 / 导出 PDF" title="打印 / 导出 PDF"></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="print-only print-head" id="printHead"></div>
+
+  <section id="hero" class="hero">
+    <div class="hero-main" id="heroMain"></div>
+    <aside class="card profile reveal" id="heroProfile"></aside>
+  </section>
+
+  <section id="highlights" class="section">
+    <div class="sec-head"><span class="eyebrow">Highlights</span><h2>亮点成果</h2><span class="hint">30 秒抓住关键信息</span></div>
+    <div class="rule"></div>
+    <div class="hl-grid" id="hlGrid"></div>
+  </section>
+
+  <section id="experience" class="section">
+    <div class="sec-head"><span class="eyebrow">Experience</span><h2>实践与校园经历</h2><span class="hint">可用 ← → 键切换标签</span></div>
+    <div class="rule"></div>
+    <div id="expWrap"></div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="sec-head"><span class="eyebrow">Works</span><h2>作品与项目</h2><span class="hint">写作发表 · 学术课程 · 组织策划</span></div>
+    <div class="rule"></div>
+    <div id="prjWrap"></div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="sec-head"><span class="eyebrow">Skills</span><h2>技能矩阵</h2><span class="hint">写作 / 思辨 / 工具与语言</span></div>
+    <div class="rule"></div>
+    <div class="skill-groups" id="skillWrap"></div>
+  </section>
+
+  <section id="education" class="section">
+    <div class="sec-head"><span class="eyebrow">Education</span><h2>教育与证书</h2></div>
+    <div class="rule"></div>
+    <div class="edu-grid">
+      <div class="card edu-card reveal" id="eduCard"></div>
+      <div class="card edu-card reveal" id="certCard"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-inner" id="footInner"></div>
+</footer>
+
+<button class="to-top no-print" id="toTop" type="button" aria-label="返回顶部"></button>
+
+<script>
+/* =========================================================
+   1. 数据层：简历内容（缺失项留空数组 / null，渲染时自动隐藏）
+   ========================================================= */
+const resume = {
+  name: '朱启洋',
+  initials: '朱',
+  role: '思想政治教育 · 本科在读',
+  tagline: '市级文学期刊发表作者',
+  location: '杭州 / 三亚',
+  phone: '18968120331',
+  emailParts: ['3326', '360971', '@', 'qq', '.com'], // 分段拼接，防爬虫抓取
+  links: [],                                          // GitHub / 作品集【待补】：留空则自动隐藏
+  summary: '思想政治教育专业本科在读，具备系统的理论素养与逻辑思辨训练；长期坚持文学写作与评论实践，作品发表于市级文学期刊《富春江》。擅长观点提炼、论证组织与文献梳理，能独立完成文案撰写、资料整理与活动协调，珍视每一次实践机会，愿以文字专长持续为团队创造价值。',
+  keywords: ['文学写作', '评论与纪实', '逻辑思辨', '文献梳理', '诗歌创作', 'Word / PPT'],
+  quickFacts: [
+    { k: '院校', v: '三亚学院' },
+    { k: '专业', v: '思想政治教育（本科在读）' },
+    { k: '学制', v: '2026.09 — 2030.06（预计）' },
+    { k: '现居', v: '杭州 / 三亚' },
+    { k: '核心优势', v: '文字写作 · 逻辑思辨 · 文献梳理' }
+  ],
+
+  highlights: [
+    { icon: 'sparkle', metric: '市级期刊', title: '《富春江》发表作品《眼中冷暖》', desc: '原创文学作品经编辑部评审后正式刊发' },
+    { icon: 'pen', metric: '万字+', title: '长期文学创作积累', desc: '围绕乡土记忆、江南人文、个体成长主题持续创作，涉猎古体诗、词、现代诗' },
+    { icon: 'users', metric: '主席', title: '校学生会主席（2024.5 — 2025.5）', desc: '参与活动策划与志愿服务，负责文案产出、资料梳理与协调' },
+    { icon: 'book', metric: '6 门', title: '专业核心课程系统修读', desc: '马原、政治学原理、伦理学、社会学概论、逻辑学、法学概论' },
+    { icon: 'award', metric: '好评', title: '课程论文与读书报告', desc: '课后延伸阅读经典文献，形成课程笔记与思考摘录' }
+  ],
+
+  experience: [
+    {
+      id: 'campus', label: '校园工作',
+      items: [
+        {
+          role: '校学生会主席', org: '校学生会', time: '2024.5 — 2025.5',
+          points: [
+            '参与活动策划、志愿服务等日常事务，承担撰写、整理与协调工作',
+            '在团队中负责文案产出与资料梳理，按时保质完成多项任务',
+            '积极参与集体讨论与协作，快速适应团队节奏，获负责人与同伴认可'
+          ]
+        },
+        {
+          role: '校学生会干事', org: '校学生会', time: '2026.10 — 至今',
+          points: [
+            '参与活动策划与日常事务执行，承担撰写、整理与协调工作',
+            '负责文案产出与资料梳理，按时保质完成多项任务',
+            '积极参与集体讨论与协作，快速适应团队节奏'
+          ]
+        }
+      ]
+    },
+    {
+      id: 'course', label: '课程实践',
+      items: [
+        {
+          role: '课程实践与理论学习', org: '三亚学院 · 思想政治教育', time: '2026.09 — 至今',
+          points: [
+            '认真修读专业核心课程，课后主动延伸阅读经典文献，形成课程笔记与思考摘录',
+            '尝试将理论视角运用于社会现象分析，完成课程论文 / 读书报告，获得任课教师好评'
+          ]
+        }
+      ]
+    }
+  ],
+
+  projects: [
+    {
+      id: 'writing', label: '写作与发表',
+      items: [
+        {
+          name: '《眼中冷暖》', meta: '《富春江》文学期刊 · 正式发表', tags: ['文学写作', '编辑评审', '市级期刊'],
+          desc: '原创文学作品经编辑部评审后正式刊发，体现较高的文字表达与审美能力。',
+          result: '市级文学期刊正式刊发'
+        },
+        {
+          name: '长期文学创作计划', meta: '持续创作 · 累计万字', tags: ['古体诗 / 词', '现代诗', '纪实与评论'],
+          desc: '围绕乡土记忆、江南人文、个体成长等主题持续创作，兼顾诗歌与散文纪实文体。',
+          result: '累计创作万字以上'
+        }
+      ]
+    },
+    {
+      id: 'academic', label: '学术与课程',
+      items: [
+        {
+          name: '课程论文与读书报告', meta: '思想政治教育专业 · 课程实践', tags: ['理论分析', '论证结构', '文献阅读'],
+          desc: '以专业理论视角分析社会现象，完成多篇课程论文与读书报告，论点清晰、结构完整。',
+          result: '获任课教师好评'
+        },
+        {
+          name: '经典文献阅读笔记', meta: '课外延伸阅读 · 长期进行', tags: ['信息检索', '文献梳理', '笔记体系'],
+          desc: '围绕专业核心课程主动延伸阅读经典文献，形成系统的课程笔记与思考摘录。',
+          result: '形成课程笔记与思考摘录'
+        }
+      ]
+    },
+    {
+      id: 'org', label: '组织与策划',
+      items: [
+        {
+          name: '校园活动策划与执行', meta: '校学生会 · 策划 / 文案 / 协调', tags: ['活动策划', '文案撰写', '团队协作'],
+          desc: '参与活动策划与志愿服务等日常事务，承担撰写、整理与协调工作，按时保质完成多项任务。',
+          result: '获负责人与同伴认可'
+        }
+      ]
+    }
+  ],
+
+  skills: [
+    {
+      group: '写作能力', icon: 'pen',
+      items: [
+        { name: '文学写作与评论', level: 92, note: '作品见于《富春江》' },
+        { name: '诗歌创作（古体 / 词 / 现代诗）', level: 88 },
+        { name: '议论文与纪实文体', level: 86 }
+      ]
+    },
+    {
+      group: '思辨与研究', icon: 'book',
+      items: [
+        { name: '逻辑思辨与批判性分析', level: 88, note: '专业系统训练' },
+        { name: '观点提炼与论证结构', level: 86 },
+        { name: '信息检索与文献梳理', level: 82 }
+      ]
+    },
+    {
+      group: '工具与语言', icon: 'doc',
+      items: [
+        { name: 'Word / PowerPoint 排版演示', level: 74, note: '基础排版与演示制作' },
+        { name: '中文书面与口头表达', level: 95 }
+      ]
+    }
+  ],
+
+  education: {
+    school: '三亚学院', major: '思想政治教育专业', degree: '本科在读',
+    time: '2026.09 — 2030.06（预计）',
+    courses: ['马克思主义基本原理', '政治学原理', '伦理学', '社会学概论', '逻辑学', '法学概论'],
+    note: '系统训练理论素养与逻辑思辨能力，持续将专业理论学习与写作实践相结合。'
+  },
+  certificates: [], // 证书与奖项【待补】：留空则自动隐藏该模块
+  evaluation: [
+    { icon: 'check', title: '踏实勤勉', desc: '做事认真细致，交办任务按时保质完成，值得信赖。' },
+    { icon: 'users', title: '沟通协作', desc: '乐于倾听与表达，能快速融入团队并主动补位。' },
+    { icon: 'sparkle', title: '成长型思维', desc: '学习能力强、进取心足，珍惜每一次实践机会，以文字专长持续为团队创造价值。' }
+  ],
+  i18n: { en: null }, // 如需英文版：填入 { role:'', summary:'', ... } 即自动出现语言切换按钮
+  updated: '2026年10月6日'
+};
+
+/* =========================================================
+   2. 基础工具
+   ========================================================= */
+const $ = (s, r) => (r || document).querySelector(s);
+const $$ = (s, r) => Array.prototype.slice.call((r || document).querySelectorAll(s));
+const SVG_NS = 'http://www.w3.org/2000/svg';
+
+const ICONS = {
+  phone: ['M4.6 4.6h3.6l1.8 4.3-2.3 1.5a12.6 12.6 0 0 0 5.9 5.9l1.5-2.3 4.3 1.8v3.6a1 1 0 0 1-1.1 1A16.5 16.5 0 0 1 3.6 5.7a1 1 0 0 1 1-1.1z'],
+  mail: ['M3.5 6.5h17v11h-17z', 'm4 7 8 5.5L20 7'],
+  pin: ['M12 21c4.2-4.4 6.5-7.7 6.5-11a6.5 6.5 0 1 0-13 0c0 3.3 2.3 6.6 6.5 11z', 'M9.5 10a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0'],
+  copy: ['M9 9h10v11H9z', 'M5 15.5V4.5h10'],
+  check: ['m4.5 12.5 5 5 10-11'],
+  sun: ['M8 12a4 4 0 1 0 8 0 4 4 0 1 0-8 0', 'M12 2.5v2M12 19.5v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M2.5 12h2M19.5 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4'],
+  moon: ['M20.5 14.8A8.8 8.8 0 1 1 9.2 3.5a7 7 0 0 0 11.3 11.3z'],
+  print: ['M7.5 9.5V4.5h9v5', 'M5.5 9.5h13v7h-13z', 'M8 16.5h8v4H8z'],
+  up: ['M12 19.5V5', 'M5.5 11.5 12 5l6.5 6.5'],
+  arrow: ['M4.5 12h14', 'M12.5 6l6 6-6 6'],
+  doc: ['M6.5 3.5h7L18 8v12.5H6.5z', 'M13.5 3.5V8H18', 'M9.5 12.5h5M9.5 16h3.5'],
+  pen: ['M4.5 19.5 8 18.7 18.6 8.1l-2.7-2.7L5.3 16z', 'M14.6 6.7l2.7 2.7'],
+  users: ['M15.5 20v-1.6a3.9 3.9 0 0 0-3.9-3.9H7.4a3.9 3.9 0 0 0-3.9 3.9V20', 'M9.5 10.4a3.4 3.4 0 1 0 0-6.8 3.4 3.4 0 0 0 0 6.8', 'M17.4 4.2a3.4 3.4 0 0 1 0 6.6', 'M20.5 20v-1.4a3.9 3.9 0 0 0-2.9-3.8'],
+  book: ['M12 6.5S9.6 4.5 5 4.5v13c4.6 0 7 2 7 2s2.4-2 7-2v-13c-4.6 0-7 2-7 2z', 'M12 6.5v13'],
+  cap: ['M3 9.5 12 5l9 4.5-9 4.5z', 'M7.5 12v4.4c0 1.4 2 2.6 4.5 2.6s4.5-1.2 4.5-2.6V12'],
+  award: ['M8.5 14.6 7 21l5-2.5 5 2.5-1.5-6.4', 'M8.5 10.5a3.5 3.5 0 1 0 7 0 3.5 3.5 0 1 0-7 0'],
+  sparkle: ['M12 3.5 13.6 9 19 10.6 13.6 12.2 12 17.6 10.4 12.2 5 10.6 10.4 9z'],
+  link: ['M10.5 13.5a4.5 4.5 0 0 0 6.4 0l2.1-2.1a4.5 4.5 0 0 0-6.4-6.4l-1 1', 'M13.5 10.5a4.5 4.5 0 0 0-6.4 0l-2.1 2.1a4.5 4.5 0 0 0 6.4 6.4l1-1']
+};
+
+function icon(name, cls) {
+  const svg = document.createElementNS(SVG_NS, 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('fill', 'none');
+  svg.setAttribute('stroke', 'currentColor');
+  svg.setAttribute('stroke-width', '1.7');
+  svg.setAttribute('stroke-linecap', 'round');
+  svg.setAttribute('stroke-linejoin', 'round');
+  svg.setAttribute('aria-hidden', 'true');
+  svg.setAttribute('class', 'ic' + (cls ? ' ' + cls : ''));
+  (ICONS[name] || ICONS.doc).forEach(function (d) {
+    const p = document.createElementNS(SVG_NS, 'path');
+    p.setAttribute('d', d);
+    svg.appendChild(p);
+  });
+  return svg;
+}
+
+function el(tag, attrs) {
+  const node = document.createElement(tag);
+  const kids = Array.prototype.slice.call(arguments, 2);
+  if (attrs) {
+    Object.keys(attrs).forEach(function (k) {
+      const v = attrs[k];
+      if (v === null || v === undefined || v === false) return;
+      if (k === 'class') node.className = v;
+      else if (k === 'text') node.textContent = v;
+      else if (k === 'html') node.innerHTML = v;
+      else if (k === 'dataset') Object.keys(v).forEach(function (dk) { node.dataset[dk] = v[dk]; });
+      else if (k.indexOf('on') === 0) node.addEventListener(k.slice(2).toLowerCase(), v);
+      else node.setAttribute(k, v);
+    });
+  }
+  kids.forEach(function add(c) {
+    if (c === null || c === undefined || c === false) return;
+    if (Array.isArray(c)) c.forEach(add);
+    else node.appendChild(c.nodeType ? c : document.createTextNode(String(c)));
+  });
+  return node;
+}
+
+function reduceMotion() {
+  return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+
+const CONTACT = {
+  email: resume.emailParts.join(''),
+  tel: 'tel:' + resume.phone.replace(/\s/g, '')
+};
+
+/* =========================================================
+   3. 主题
+   ========================================================= */
+function applyTheme(t, persist) {
+  document.documentElement.setAttribute('data-theme', t === 'dark' ? 'dark' : 'light');
+  if (persist) { try { localStorage.setItem('resume-theme', t); } catch (e) {} }
+  const btn = $('#themeBtn');
+  if (!btn) return;
+  const isDark = t === 'dark';
+  btn.textContent = '';
+  btn.appendChild(icon(isDark ? 'sun' : 'moon'));
+  btn.setAttribute('aria-label', isDark ? '切换到浅色模式' : '切换到深色模式');
+  btn.setAttribute('title', isDark ? '切换到浅色模式' : '切换到深色模式');
+  btn.classList.remove('fade-swap');
+  void btn.offsetWidth;
+  btn.classList.add('fade-swap');
+}
+
+function initTheme() {
+  let saved = null;
+  try { saved = localStorage.getItem('resume-theme'); } catch (e) {}
+  const sys = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  applyTheme(saved || sys, false);
+  if (window.matchMedia) {
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    const onChange = function (e) {
+      let s = null;
+      try { s = localStorage.getItem('resume-theme'); } catch (err) {}
+      if (!s) applyTheme(e.matches ? 'dark' : 'light', false);
+    };
+    if (mq.addEventListener) mq.addEventListener('change', onChange);
+    else if (mq.addListener) mq.addListener(onChange);
+  }
+  const btn = $('#themeBtn');
+  if (btn) btn.addEventListener('click', function () {
+    applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', true);
+  });
+}
+
+/* =========================================================
+   4. 渲染
+   ========================================================= */
+const SECTIONS = [
+  { id: 'hero', label: '概览' },
+  { id: 'highlights', label: '亮点' },
+  { id: 'experience', label: '经历' },
+  { id: 'projects', label: '作品' },
+  { id: 'skills', label: '技能' },
+  { id: 'education', label: '教育' }
+];
+
+function renderNav() {
+  $('#brandMark').textContent = resume.initials || resume.name.slice(0, 1);
+  $('#brandName').textContent = resume.name;
+  const nav = $('#navLinks');
+  SECTIONS.forEach(function (s) {
+    nav.appendChild(el('button', {
+      class: 'nav-link', type: 'button', text: s.label, dataset: { target: s.id },
+      'aria-label': '跳转到' + s.label,
+      onclick: function () {
+        const t = document.getElementById(s.id);
+        if (t) t.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'start' });
+      }
+    }));
+  });
+  const pb = $('#printBtn');
+  pb.appendChild(icon('print'));
+  pb.addEventListener('click', function () { window.print(); });
+}
+
+function renderHero() {
+  const main = $('#heroMain');
+  main.appendChild(el('div', { class: 'reveal in' },
+    el('h1', null, resume.name, el('span', { class: 'pill', text: resume.tagline })),
+    el('div', { class: 'hero-role' },
+      el('span', { text: resume.role }),
+      el('span', { class: 'dot-sep' }),
+      el('span', { text: resume.location })
+    )
+  ));
+
+  main.appendChild(el('p', { class: 'summary reveal in', text: resume.summary }));
+
+  const kw = el('div', { class: 'keywords reveal in' });
+  resume.keywords.forEach(function (k) { kw.appendChild(el('span', { class: 'chip', text: k })); });
+  main.appendChild(kw);
+
+  const row = el('div', { class: 'contact-row reveal in no-print' });
+
+  if (resume.phone) {
+    row.appendChild(el('a', { class: 'btn', href: CONTACT.tel, title: '拨打电话' },
+      icon('phone'), el('span', { text: resume.phone })));
+  }
+
+  const copyBtn = el('button', {
+    class: 'btn primary', type: 'button', title: '复制邮箱地址',
+    onclick: function () {
+      copyText(CONTACT.email).then(function (ok) {
+        copyBtn.textContent = '';
+        copyBtn.appendChild(icon(ok ? 'check' : 'mail'));
+        copyBtn.appendChild(el('span', { text: ok ? '邮箱已复制' : CONTACT.email }));
+        copyBtn.classList.toggle('ok', ok);
+        setTimeout(function () {
+          copyBtn.textContent = '';
+          copyBtn.appendChild(icon('copy'));
+          copyBtn.appendChild(el('span', { text: '复制邮箱' }));
+          copyBtn.classList.remove('ok');
+        }, 1800);
+      });
+    }
+  }, icon('copy'), el('span', { text: '复制邮箱' }));
+  row.appendChild(copyBtn);
+
+  row.appendChild(el('button', {
+    class: 'btn', type: 'button', title: '打印或导出 PDF',
+    onclick: function () { window.print(); }
+  }, icon('print'), el('span', { text: '打印 / 导出 PDF' })));
+
+  (resume.links || []).forEach(function (l) {
+    row.appendChild(el('a', { class: 'btn', href: l.url, target: '_blank', rel: 'noopener noreferrer' },
+      icon('link'), el('span', { text: l.label })));
+  });
+
+  main.appendChild(row);
+
+  // 右侧简介卡
+  const p = $('#heroProfile');
+  p.appendChild(el('div', { class: 'avatar', text: resume.initials || resume.name.slice(0, 1) }));
+  p.appendChild(el('h3', { text: '基本信息' }));
+  const facts = el('div', { class: 'facts' });
+  resume.quickFacts.forEach(function (f) {
+    facts.appendChild(el('div', { class: 'fact' },
+      el('span', { class: 'k', text: f.k }),
+      el('span', { class: 'v', text: f.v })
+    ));
+  });
+  p.appendChild(facts);
+
+  const evals = resume.evaluation || [];
+  if (evals.length) {
+    p.appendChild(el('h3', { text: '自我评价', }));
+    const list = el('div', { class: 'eval-list' });
+    evals.forEach(function (e) {
+      list.appendChild(el('div', { class: 'eval-item' }, icon(e.icon || 'check'),
+        el('div', null, el('b', { text: e.title }), el('p', { text: e.desc }))));
+    });
+    p.appendChild(list);
+  }
+}
+
+function renderHighlights() {
+  const grid = $('#hlGrid');
+  const data = resume.highlights || [];
+  if (!data.length) { $('#highlights').setAttribute('hidden', 'hidden'); return; }
+  data.forEach(function (h) {
+    grid.appendChild(el('article', { class: 'card hl-card reveal' },
+      el('div', { class: 'top' }, icon(h.icon || 'sparkle'), el('span', { class: 'metric', text: h.metric })),
+      el('h3', { text: h.title }),
+      el('p', { text: h.desc })
+    ));
+  });
+}
+
+/* ---- Tabs 通用构建 ---- */
+function buildTabs(host, tabs, renderPanel, groupLabel) {
+  host.textContent = '';
+  const tablist = el('div', { class: 'tabs', role: 'tablist', 'aria-label': groupLabel });
+  const panels = el('div', { class: 'panels' + (tabs.length > 1 ? ' multi' : '') });
+
+  function select(i, focus) {
+    tabs.forEach(function (_, j) {
+      const b = tablist.children[j];
+      const pn = panels.children[j];
+      const on = i === j;
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.tabIndex = on ? 0 : -1;
+      pn.hidden = !on;
+      if (on) { pn.style.animation = 'none'; void pn.offsetWidth; pn.style.animation = ''; }
+    });
+    if (focus) tablist.children[i].focus();
+  }
+
+  tabs.forEach(function (t, i) {
+    const pid = groupLabel + '-panel-' + t.id;
+    const bid = groupLabel + '-tab-' + t.id;
+    const btn = el('button', {
+      class: 'tab', type: 'button', role: 'tab', id: bid,
+      'aria-controls': pid, 'aria-selected': i === 0 ? 'true' : 'false',
+      tabindex: i === 0 ? 0 : -1, text: t.label,
+      onclick: function () { select(i, false); }
+    });
+    const panel = el('div', {
+      class: 'panel', role: 'tabpanel', id: pid, tabindex: 0,
+      'aria-labelledby': bid, dataset: { label: t.label }
+    }, renderPanel(t));
+    if (i !== 0) panel.hidden = true;
+    tablist.appendChild(btn);
+    panels.appendChild(panel);
+  });
+
+  tablist.addEventListener('keydown', function (e) {
+    const cur = tabs.findIndex(function (_, j) { return tablist.children[j].getAttribute('aria-selected') === 'true'; });
+    let next = -1;
+    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = (cur + 1) % tabs.length;
+    else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = (cur - 1 + tabs.length) % tabs.length;
+    else if (e.key === 'Home') next = 0;
+    else if (e.key === 'End') next = tabs.length - 1;
+    if (next >= 0) { e.preventDefault(); select(next, true); }
+  });
+
+  host.appendChild(tablist);
+  host.appendChild(panels);
+  return panels;
+}
+
+function renderTimeline(group) {
+  const ol = el('ol', { class: 'timeline' });
+  group.items.forEach(function (it) {
+    const body = el('div', { class: 'card tl-body' },
+      el('div', { class: 'tl-head' },
+        el('h3', { class: 'tl-role', text: it.role }),
+        it.org ? el('span', { class: 'tl-org', text: it.org }) : null,
+        it.time ? el('span', { class: 'tl-time', text: it.time }) : null
+      ),
+      el('ul', { class: 'points' }, (it.points || []).map(function (p) { return el('li', { text: p }); }))
+    );
+    ol.appendChild(el('li', { class: 'tl-item reveal' }, el('span', { class: 'tl-dot' }), body));
+  });
+  return ol;
+}
+
+function renderProjectCards(group) {
+  const wrap = el('div', { class: 'cards' });
+  group.items.forEach(function (it) {
+    const card = el('article', { class: 'card p-card reveal' },
+      el('h3', { text: it.name }),
+      it.meta ? el('div', { class: 'p-meta', text: it.meta }) : null,
+      el('p', { class: 'p-desc', text: it.desc }),
+      el('div', { class: 'p-tags' }, (it.tags || []).map(function (t) { return el('span', { class: 'chip', text: t }); })),
+      it.result ? el('div', { class: 'p-result' }, icon('check'), el('span', { text: it.result })) : null
+    );
+    wrap.appendChild(card);
+  });
+  return wrap;
+}
+
+function renderExperience() {
+  const groups = (resume.experience || []).filter(function (g) { return g.items && g.items.length; });
+  if (!groups.length) { $('#experience').setAttribute('hidden', 'hidden'); return; }
+  buildTabs($('#expWrap'), groups, renderTimeline, '经历');
+}
+
+function renderProjects() {
+  const groups = (resume.projects || []).filter(function (g) { return g.items && g.items.length; });
+  if (!groups.length) { $('#projects').setAttribute('hidden', 'hidden'); return; }
+  buildTabs($('#prjWrap'), groups, renderProjectCards, '作品');
+}
+
+function renderSkills() {
+  const wrap = $('#skillWrap');
+  const groups = resume.skills || [];
+  if (!groups.length) { $('#skills').setAttribute('hidden', 'hidden'); return; }
+  groups.forEach(function (g) {
+    const card = el('div', { class: 'card skill-card reveal' }, el('h3', null, icon(g.icon || 'doc'), el('span', { text: g.group })));
+    g.items.forEach(function (s) {
+      card.appendChild(el('div', { class: 'skill' },
+        el('div', { class: 'skill-top' },
+          el('span', null, el('span', { text: s.name }), s.note ? el('span', { class: 'skill-note', text: ' · ' + s.note }) : null),
+          el('span', { class: 'skill-note', text: s.level + '%' })
+        ),
+        el('div', { class: 'bar', role: 'progressbar', 'aria-label': s.name, 'aria-valuenow': s.level, 'aria-valuemin': 0, 'aria-valuemax': 100 },
+          el('span', { style: '--w:' + s.level + '%' }))
+      ));
+    });
+    wrap.appendChild(card);
+  });
+}
+
+function renderEducation() {
+  const edu = resume.education;
+  const card = $('#eduCard');
+  if (!edu) { $('#education').setAttribute('hidden', 'hidden'); return; }
+  card.appendChild(el('div', { class: 'edu-school' }, icon('cap'), el('span', { text: edu.school })));
+  card.appendChild(el('div', { class: 'edu-major', text: (edu.major || '') + (edu.degree ? ' · ' + edu.degree : '') }));
+  if (edu.time) card.appendChild(el('div', { class: 'edu-time', text: edu.time }));
+  if (edu.courses && edu.courses.length) {
+    card.appendChild(el('div', { class: 'courses' }, edu.courses.map(function (c) { return el('span', { class: 'chip', text: c }); })));
+  }
+  if (edu.note) card.appendChild(el('p', { class: 'edu-note', text: edu.note }));
+
+  const certs = resume.certificates || [];
+  const certCard = $('#certCard');
+  if (!certs.length) { certCard.setAttribute('hidden', 'hidden'); return; }
+  certCard.appendChild(el('div', { class: 'edu-school' }, icon('award'), el('span', { text: '获奖与证书' })));
+  certCard.appendChild(el('ul', { class: 'points' }, certs.map(function (c) { return el('li', { text: c }); })));
+}
+
+function renderFooter() {
+  $('#footInner').appendChild(el('span', { text: '© ' + new Date().getFullYear() + ' ' + resume.name + ' · 个人简历' }));
+  $('#footInner').appendChild(el('span', { text: '最后更新：' + resume.updated + ' · 本页为单文件 HTML，支持离线打开与打印' }));
+}
+
+function renderPrintHead() {
+  const box = $('#printHead');
+  box.appendChild(el('h1', { text: resume.name + ' · ' + resume.role }));
+  const parts = [];
+  if (resume.tagline) parts.push(resume.tagline);
+  if (resume.phone) parts.push(resume.phone);
+  if (CONTACT.email) parts.push(CONTACT.email);
+  if (resume.location) parts.push(resume.location);
+  box.appendChild(el('p', { text: parts.join('　|　') }));
+}
+
+/* ---- 语言切换（仅当存在双语数据时出现） ---- */
+function renderLangSwitch() {
+  const en = resume.i18n && resume.i18n.en;
+  const btn = $('#langBtn');
+  if (!en) { btn.hidden = true; return; }
+  btn.hidden = false;
+  btn.textContent = 'EN';
+  btn.setAttribute('aria-label', '切换语言');
+  btn.addEventListener('click', function () {
+    const toEn = document.documentElement.lang !== 'en';
+    applyLang(toEn ? 'en' : 'zh');
+    btn.textContent = toEn ? '中' : 'EN';
+  });
+}
+function applyLang() { /* 预留：接入 resume.i18n.en 后在此替换文案 */ }
+
+/* ---- 复制 ---- */
+function copyText(text) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    return navigator.clipboard.writeText(text).then(function () { return true; }, function () { return legacyCopy(text); });
+  }
+  return Promise.resolve(legacyCopy(text));
+}
+function legacyCopy(text) {
+  try {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', 'readonly');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    const ok = document.execCommand('copy');
+    document.body.removeChild(ta);
+    return ok;
+  } catch (e) { return false; }
+}
+
+/* ---- 动效与滚动 ---- */
+function setupReveal() {
+  const nodes = $$('.reveal');
+  if (!('IntersectionObserver' in window) || reduceMotion()) {
+    nodes.forEach(function (n) { n.classList.add('in'); });
+    return;
+  }
+  const io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+  nodes.forEach(function (n) { io.observe(n); });
+}
+
+function setupScrollSpy() {
+  const links = $$('.nav-link');
+  let ticking = false;
+  function update() {
+    const y = window.scrollY + 140;
+    let active = SECTIONS[0].id;
+    SECTIONS.forEach(function (s) {
+      const node = document.getElementById(s.id);
+      if (node && node.offsetTop <= y) active = s.id;
+    });
+    if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 60) active = SECTIONS[SECTIONS.length - 1].id;
+    links.forEach(function (l) {
+      const on = l.dataset.target === active;
+      if (on) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current');
+    });
+    const top = $('#toTop');
+    if (window.scrollY > 420) top.classList.add('show'); else top.classList.remove('show');
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+  }, { passive: true });
+  update();
+}
+
+function initToTop() {
+  const btn = $('#toTop');
+  btn.appendChild(icon('up'));
+  btn.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: reduceMotion() ? 'auto' : 'smooth' });
+  });
+}
+
+/* =========================================================
+   5. 启动
+   ========================================================= */
+function boot() {
+  initTheme();
+  renderNav();
+  renderHero();
+  renderHighlights();
+  renderExperience();
+  renderProjects();
+  renderSkills();
+  renderEducation();
+  renderFooter();
+  renderPrintHead();
+  renderLangSwitch();
+  initToTop();
+  setupReveal();
+  setupScrollSpy();
+}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+else boot();
+</script>
+</body>
+</html>
